@@ -6,6 +6,12 @@ DyslexEase changes the typography and spacing of any webpage you visit, so text 
 
 ![DyslexEase popup](screenshots/popup.png)
 
+## Before and after
+
+| Before | After |
+|--------|-------|
+| ![Before](screenshots/before.png) | ![After](screenshots/after.png) |
+
 ## Features
 
 - **Dyslexia-friendly font:** switches page text to OpenDyslexic, a typeface with heavy bottoms and distinct letter shapes that help prevent letter flipping.
@@ -53,6 +59,7 @@ dyslexease/
 ├── popup.html        # Popup interface
 ├── popup.css         # Popup styling
 ├── popup.js          # Popup logic, saving, and messaging
+├── screenshots/      # Images used in this README
 └── fonts/
     └── OpenDyslexic-Regular.woff2   # Optional, see Installation
 ```
